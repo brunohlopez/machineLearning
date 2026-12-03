@@ -7,6 +7,7 @@ Index of my data science and machine learning projects: remote sensing, energy, 
 | Project | What it is | Stack |
 |---|---|---|
 | [**Sentinel Flyover**](https://github.com/brunohlopez/sentinel-flyover) · [live demo](https://brunohlopez.github.io/sentinel-flyover/) | Nonstop, full-screen flyover of live Sentinel-2 L2A imagery in the browser: band composites, 11 spectral indices, ~90 curated places, GIF/MP4 clip recording. No server or API keys. | JavaScript, OpenLayers, geotiff.js, WebGL, STAC |
+| [**Sentinel Drop**](https://github.com/brunohlopez/sentinel-drop) · [live demo](https://brunohlopez.github.io/sentinel-drop/) | Drop anywhere on Earth and explore live Sentinel-2 imagery: recent passes, composites and indices, custom band mixes, a 12-band spectral probe, pass GIFs and a guess-the-place game | JavaScript, OpenLayers, geotiff.js, WebGL, STAC |
 | [**AVIRIS-NG Hyperspectral**](https://github.com/brunohlopez/aviris-hyperspectral) | Streamlit app for the NASA/JPL flight-line catalog, ~422-band spectra and dNBR burn-scar mapping, plus KML/shapefile tooling | Python, Streamlit, rasterio, GDAL |
 | [**Land Cover Time Series**](https://github.com/brunohlopez/landcover-timeseries) | Draw an area, browse Sentinel-2 / Landsat scenes over it, and chart Dynamic World land-cover change | Python, Streamlit, Google Earth Engine |
 
