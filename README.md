@@ -1,6 +1,6 @@
-# Machine Learning & Geospatial Projects
+# Projects
 
-Index of my projects in geospatial data science, remote sensing and machine learning. Each project now has its own repo. This one links to them and keeps the shared history from when they all lived here.
+Index of my data science and machine learning projects: remote sensing, energy, research, and things I build for fun. Each project now has its own repo. This one links to them and keeps the shared history from when they all lived here.
 
 ## Remote sensing
 
@@ -10,11 +10,15 @@ Index of my projects in geospatial data science, remote sensing and machine lear
 | [**AVIRIS-NG Hyperspectral**](https://github.com/brunohlopez/aviris-hyperspectral) | Streamlit app for the NASA/JPL flight-line catalog, ~422-band spectra and dNBR burn-scar mapping, plus KML/shapefile tooling | Python, Streamlit, rasterio, GDAL |
 | [**Land Cover Time Series**](https://github.com/brunohlopez/landcover-timeseries) | Draw an area, browse Sentinel-2 / Landsat scenes over it, and chart Dynamic World land-cover change | Python, Streamlit, Google Earth Engine |
 
-## Computer vision
+## Just for fun
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**Manga Face Detection**](https://github.com/brunohlopez/manga-face-detection) | Mask R-CNN fine-tuned on manga pages I labeled myself in CVAT | PyTorch, torchvision |
+| [**Manga Face Detection**](https://github.com/brunohlopez/manga-face-detection) | Mask R-CNN fine-tuned on manga pages I labeled myself in CVAT. A character-discovery model for whole chapters is next. | PyTorch, torchvision |
+
+## Energy
+
+Coming soon. My energy work so far (solar performance models at Tesla, regulatory data and LLM pipelines at PG&E, land and budget tooling at Intersect Power) was done on the job, and personal energy projects will be listed here.
 
 ## Research
 
@@ -24,4 +28,4 @@ Index of my projects in geospatial data science, remote sensing and machine lear
 
 ---
 
-Bruno Lopez: geospatial data scientist and ML engineer · [brunohlopez.github.io](https://brunohlopez.github.io)
+Bruno Lopez: data scientist and ML engineer · [brunohlopez.github.io](https://brunohlopez.github.io)
